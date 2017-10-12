@@ -1,6 +1,6 @@
-Welcome to our 411-practicum wiki!
+Welcome to the wiki for 411 Practicum Team 16!
 
-For the 411-practicum, we propose to create an Ultra-Violet (UV) exposure logger. This device would record a wearer's daily exposure to UV and return the data in some form.
+For our Practicum, we propose creating an Ultra-Violet (UV) exposure logger. This device would record a wearer's daily exposure to UV and return the data to the wearer.
 
 It will have as inputs:
 
