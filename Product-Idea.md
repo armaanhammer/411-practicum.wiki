@@ -4,12 +4,12 @@ For the 411-practicum, we propose to create an Ultra-Violet (UV) exposure logger
 
 It will have as inputs:
 
-(definitely) A UV sensor
-(possibly) A switch
-(possibly) Other inputs as yet undecided.
+* (definitely) A UV sensor
+* (possibly) A switch
+* (possibly) Other inputs as yet undecided.
 
 It will have as outputs:
 
-(definitely) A log file extractable via serial, USB, or some other method
-(possibly) LED indicators
-(possibly) Rotating dials analogous to those on an electrical utility analog power meter
+* (definitely) A log file extractable via serial, USB, or some other method
+* (possibly) LED indicators
+* (possibly) Rotating dials analogous to those on an electrical utility analog power meter
