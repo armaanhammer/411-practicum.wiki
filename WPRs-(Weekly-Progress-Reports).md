@@ -4,6 +4,18 @@ Please add your WPRs below your name Header.
 
 # Armaan Roshani
 
+* Week 10/22/17 - 10/28/17
+This week: Attempted to set up the STM32 F0, but realized our dev kit does not have enough memory to contain the SD Card libraries. Decided on ESP8266 as platform instead. Ordered NodeMCU 1.0 dev kit.
+Next Week: Receive NodeMCU dev kits. Start coding for it.
+
+* Week 10/29/17 - 11/4/17
+This week: Received NodeMCU dev kits. Began coding for it. Deciding between using native NodeMCU or Arduino for coding.
+Next Week: Setup prototype based on dev kit.
+
+* Week 11/5/17 - 11/11/17
+This week: Built test sketch for ESP8266 in Arduino. Breadboarding
+Next Week: Finalize parts list on digital side for board layout and BOM.
+
 # David Yakovlev
 
 # Dylan Zodrow
