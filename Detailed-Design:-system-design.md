@@ -1,0 +1,1 @@
+PDF of our Detailed design can be found [here](https://github.com/armaanhammer/411-practicum/blob/master/Detailed_Design_UV_Monitor.pdf).
