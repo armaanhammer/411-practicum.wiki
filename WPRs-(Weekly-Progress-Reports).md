@@ -31,3 +31,21 @@ Next Week: Finalize parts list on digital side for board layout and BOM.
 This week: Order 2 types of UV sensors. Attended EagleCAD workshops.
 
 Next Week: Take measurements of the UV sensors and design circuit.
+
+* Week 10/23/17 - 10/27/17
+
+This week: Completed preliminary schematic for the UV Monitor.
+
+Next week: Massage schematic into 'final schematic'.
+
+* Week 10/30/17 - 11/3/17
+
+This week: Completed 'Final schematic' and posted on Github. Began working on preliminary circuit board layout.
+
+Next week: Finish preliminary circuit board layout.
+
+* Week 11/6/17 - 11/10/17
+
+This week: Finished preliminary circuit board layout and posted on Github. Created a BOM for the circuit board and posted on Github. Ordered parts from Digikey.
+
+Next week: Get circuit board ready for submitting to OSH Park.
