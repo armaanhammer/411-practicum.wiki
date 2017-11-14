@@ -24,18 +24,19 @@ Next Week: Finalize parts list on digital side for board layout and BOM.
 
 # David Yakovlev
 
-Week 10/29/17 - 11/4/17
+*Week 10/29/17 - 11/4/17
 
 This week: Received NodeMCU dev kits. Began coding in Arduino.
 
 Next Week: Setup prototype based on dev kit.
 
-Week 11/5/17 - 11/11/17
+*Week 11/5/17 - 11/11/17
+
 This week: Breadboarding prototype.
 
 Next Week: Finalize parts list for board layout and BOM.
 
-Week 11/12/17 - 11/18/17
+*Week 11/12/17 - 11/18/17
 
 This week: Completing Breadboard prototype and finalizing part list for board layout.
 
