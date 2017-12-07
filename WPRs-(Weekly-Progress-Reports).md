@@ -28,6 +28,12 @@ This week: Starting to provide feedback about PCD layout
 
 Next Week: Finalize PCB for board production
 
+* Week 11/19/17 - 11/25/17
+
+This week: Receive board
+
+Next Week: Begin to populate board
+
 # David Yakovlev
 
 * Week 10/29/17 - 11/4/17
