@@ -22,6 +22,12 @@ This week: Built test sketch for ESP8266 in Arduino. Breadboarding
 
 Next Week: Finalize parts list on digital side for board layout and BOM.
 
+* Week 11/12/17 - 11/18/17
+
+This week: Starting to provide feedback about PCD layout
+
+Next Week: Finalize PCB for board production
+
 # David Yakovlev
 
 * Week 10/29/17 - 11/4/17
