@@ -34,6 +34,12 @@ This week: Receive board
 
 Next Week: Begin to populate board
 
+* Week 11/26/17 - 12/02/17
+
+This week: Populated and debugged board
+
+Next Week: Prepare to present!
+
 # David Yakovlev
 
 * Week 10/29/17 - 11/4/17
